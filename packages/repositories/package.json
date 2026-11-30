@@ -45,9 +45,9 @@
     },
     "devDependencies": {
         "chalk": "^4.1.2",
-        "tsc-alias": "^1.9.10",
+        "tsc-alias": "^1.9.12",
         "typescript": "^5.9.3",
-        "vitest": "^5.1.1"
+        "vitest": "^5.1.2"
     },
     "keywords": [
         "eslint",
