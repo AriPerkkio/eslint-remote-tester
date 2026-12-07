@@ -22,10 +22,10 @@ importers:
         version: 10.1.9(eslint@10.16.0)
       eslint-plugin-prettier:
         specifier: ^5.5.7
-        version: 5.5.7(eslint-config-prettier@10.1.9)(eslint@10.16.0)(prettier@3.10.1)
+        version: 5.5.7(eslint-config-prettier@10.1.9)(eslint@10.16.0)(prettier@3.10.2)
       prettier:
-        specifier: ^3.10.1
-        version: 3.10.1
+        specifier: ^3.10.2
+        version: 3.10.2
       publint:
         specifier: ^0.3.25
         version: 0.3.25
@@ -39,8 +39,8 @@ importers:
   packages/eslint-remote-tester:
     dependencies:
       '@babel/code-frame':
-        specifier: ^7.29.7
-        version: 7.29.7
+        specifier: ^7.29.17
+        version: 7.29.17
       JSONStream:
         specifier: ^1.3.5
         version: 1.3.5
@@ -129,16 +129,16 @@ importers:
 
 packages:
 
-  /@babel/code-frame@7.29.7:
-    resolution: {integrity: sha512-Aup7aUOfpbAUg2ROOJN6Iw5f9DMBlzu0mIkm/malLQFN/YQgO48wCj0Kxa3sEHJvPVFg7siR+qRInwXd2qhQKw==}
+  /@babel/code-frame@7.29.17:
+    resolution: {integrity: sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==}
     engines: {node: '>=6.9.0'}
     dependencies:
-      '@babel/helper-validator-identifier': 7.29.7
+      '@babel/helper-validator-identifier': 7.29.17
       js-tokens: 4.0.0
       picocolors: 1.1.1
 
-  /@babel/helper-validator-identifier@7.29.7:
-    resolution: {integrity: sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg==}
+  /@babel/helper-validator-identifier@7.29.17:
+    resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
     engines: {node: '>=6.9.0'}
 
   /@cacheable/memory@2.2.0:
@@ -1773,7 +1773,7 @@ packages:
     resolution: {integrity: sha512-HnFo8pwft7ZkVJrTwgz/ko2wD7WeTv8qZpxTVSrz3oKrEDROfXNhJGk3tT4lKSBBG3Zs44hgclevZJVBd6cC1g==}
     dev: true
 
-  /eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9)(eslint@10.16.0)(prettier@3.10.1):
+  /eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9)(eslint@10.16.0)(prettier@3.10.2):
     resolution: {integrity: sha512-WjHyn3GrFd+ZR0rzsLiM4zJZ35PZMOE0SUIxzGmnWNG0126yNfJKJzObmmkYDwHJfGlkz3PSlzyG9ez/LJntwg==}
     engines: {node: ^14.18.0 || >=16.0.0}
     peerDependencies:
@@ -1789,7 +1789,7 @@ packages:
     dependencies:
       eslint: 10.16.0(jiti@2.7.0)
       eslint-config-prettier: 10.1.9(eslint@10.16.0)
-      prettier: 3.10.1
+      prettier: 3.10.2
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
     dev: true
@@ -2508,7 +2508,7 @@ packages:
     resolution: {integrity: sha512-rum1bPifK5SSar35Z6EKZuYPJx85pkNaFrxBK3mwdfSJ1/WKbYrjoW/zTPSjRRamfmVX1ACBIdFAO0VRErW/EA==}
     engines: {node: '>=18'}
     dependencies:
-      '@babel/code-frame': 7.29.7
+      '@babel/code-frame': 7.29.17
       index-to-position: 0.1.2
       type-fest: 4.18.2
     dev: true
@@ -2578,8 +2578,8 @@ packages:
       fast-diff: 1.3.0
     dev: true
 
-  /prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  /prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
     dev: true
