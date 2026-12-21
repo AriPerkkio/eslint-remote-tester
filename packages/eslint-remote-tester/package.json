@@ -69,7 +69,7 @@
         "ink-testing-library": "^2.1.0",
         "jiti": "^2.7.0",
         "node-pty": "^1.1.0",
-        "strip-ansi": "^6.0.1",
+        "strip-ansi": "^8.0.0",
         "typescript": "^5.9.3",
         "vitest": "^5.1.2"
     },
